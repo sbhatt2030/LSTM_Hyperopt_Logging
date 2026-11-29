@@ -44,7 +44,7 @@
     "batch_size": null,
     "device": "cuda",
     "plot_save_dir": "plots/prediction",
-    "tracking_uri": "http://hurco-lambda.hurco.com:8090",
+    "tracking_uri": "http://localhost:8090",
     "error_names": [
       "e_enc",
       "e_scale"
@@ -67,7 +67,7 @@
     "save_model_path": null,
     "batch_size": null,
     "plot_save_dir": "plots/compensation_v3",
-    "mlflow_tracking_uri": "http://hurco-lambda.hurco.com:8090",
+    "mlflow_tracking_uri": "http://localhost:8090",
     "mlflow_experiment_name": "compensation_v3",
     "data_dir": "data/comp/"
   }

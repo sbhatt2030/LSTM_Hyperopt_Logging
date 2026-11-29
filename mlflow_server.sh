@@ -1,1 +1,1 @@
-mlflow server -h 0.0.0.0 -p 8090 --backend-store-uri sqlite:///reversal_comp.db --default-artifact-root 'file:~/mlartifacts' --allowed-hosts "hurco-lambda.hurco.com:8090,172.16.1.71:8090" --cors-allowed-origins http://hurco-lambda.hurco.com:8090,http://172.16.1.71:8090
+mlflow server -h 0.0.0.0 -p 8090 --backend-store-uri sqlite:///reversal_comp.db --default-artifact-root 'file:~/mlartifacts' --allowed-hosts "localhost:8090" --cors-allowed-origins http://localhost:8090

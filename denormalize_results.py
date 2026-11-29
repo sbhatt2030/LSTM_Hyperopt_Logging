@@ -29,7 +29,7 @@ import mlflow
 from mlflow.tracking import MlflowClient
 
 MM_TO_MICRONS = 1000.0
-DEFAULT_URI   = "http://hurco-lambda.hurco.com:8090"
+DEFAULT_URI   = "http://localhost:8090"
 DEFAULT_STATS = "combined_statistics.json"
 
 

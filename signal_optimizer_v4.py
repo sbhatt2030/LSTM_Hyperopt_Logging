@@ -927,7 +927,7 @@ if __name__ == '__main__':
     # ============================================================
     # CONFIGURATION
     # ============================================================
-    TRACKING_URI   = 'http://hurco-lambda.hurco.com:8090'
+    TRACKING_URI   = 'http://localhost:8090'
     MODEL_RUN_ID   = 'af3f1aaf616843e7b15a9f0637ae6131'
     MODEL_PATH     = '/home/bhatts/LSTM_Hyperopt_Logging/~/mlartifacts/23/models/m-675fe5ff09694de99805a64483630bcc/artifacts/data/model.pth'
     DATA_FILE_PATH = 'data/clean_final.npy'

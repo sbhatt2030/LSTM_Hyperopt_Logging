@@ -1167,7 +1167,7 @@ def train_model(
 
     #Logging
     mlflow_experiment_id:int = 0,
-    tracking_uri:str = "http://hurco-lambda.hurco.com:8090",
+    tracking_uri:str = "http://localhost:8090",
     
     # Early stopping parameters
     early_stopping_patience: int = 10,

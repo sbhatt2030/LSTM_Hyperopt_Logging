@@ -8,7 +8,11 @@ This repo backs the MSEC papers on data-driven following-error prediction and ve
 2. **Error compensation:** a second GRU uses the frozen prediction model's hidden states and an error delta (ΔE) to predict the VFF change (ΔVFF) that cancels the error.
 3. **Trajectory correction:** a trained prediction model is used inside an optimisation loop to find a modified command signal that minimises predicted error within kinematic limits.
 
-> Paper citations: _add the MSEC paper references / DOIs here._
+**Papers** (ASME MSEC 2026):
+- S. Bhatt et al., "LSTM-Based Feedforward Error Prediction and Compensation for CNC Trajectory Control," [doi:10.1115/MSEC2026-182518](https://doi.org/10.1115/MSEC2026-182518)
+- S. Bhatt\*, M. Nassar\* et al., "Optimization-Based Trajectory Correction for CNC Machining Using LSTM Error Models," [doi:10.1115/MSEC2026-182650](https://doi.org/10.1115/MSEC2026-182650) (\*joint first authors)
+
+The training data comes from the real-time collection system in [data_generation](https://github.com/sbhatt2030/data_generation).
 
 ## Layout
 
@@ -22,7 +26,7 @@ This repo backs the MSEC papers on data-driven following-error prediction and ve
 | `signal_optimizer_v4.py` | Trajectory correction in position space (δx optimised directly, δv/δa found by finite differences). Its docstring calls it "v5". |
 | `normalized_datasate.py` | Streams a large `.npy` dataset and writes per-channel stats plus a normalised copy without loading it all into RAM. |
 | `denormalize_results.py` | Pulls `best_val_loss` from MLflow and converts it to physical RMSE (mm / µm) using `combined_statistics.json`. |
-| `query_and_plot.py`, `new_file.py` | Query MLflow and draw hyperparameter-vs-loss scatter plots (they use different filters). |
+| `query_and_plot.py`, `query_and_plot_filtered.py` | Query MLflow and draw hyperparameter-vs-loss scatter plots (they use different filters). |
 | `signal_inspector.html` | Standalone browser tool for looking at signals. |
 | `config.json` | Shared config, plus per-pipeline config. |
 | `experiment.csv`, `experiment_updated.csv` | Experiment definitions. Each row is one run. |
@@ -55,8 +59,8 @@ python hyperparam_opt.py
 python denormalize_results.py --output results.csv
 ```
 
-The tracking URI is hard-coded in each script (`TRACKING_URI` / `set_tracking_uri`). Change it there if your server is somewhere else.
+The tracking URI is hard-coded in each script (`TRACKING_URI` / `set_tracking_uri`) and defaults to `http://localhost:8090`. Change it there if your server is somewhere else.
 
 ## History
 
-Earlier script versions (`signal_optimizer.py` and its v2/v3, `train_val_loop_comp.py` and its v2) were removed because the files above replace them. They are still in the git history.
+`query_and_plot_filtered.py` was previously named `new_file.py`. Earlier script versions (`signal_optimizer.py` and its v2/v3, `train_val_loop_comp.py` and its v2) were removed because the files above replace them. They are still in the git history.

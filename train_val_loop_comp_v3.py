@@ -874,7 +874,7 @@ def train_model(
     gpu_pred:                   str   = 'cuda:0',
     gpu_comp:                   str   = 'cuda:1',
     # ── MLflow ───────────────────────────────────────────────────────────────
-    mlflow_tracking_uri:        str   = 'http://hurco-lambda.hurco.com:8090',
+    mlflow_tracking_uri:        str   = 'http://localhost:8090',
     mlflow_experiment_name:     str   = 'compensation_v3',
     mlflow_run_name:            Optional[str] = None,
     # ── Misc ─────────────────────────────────────────────────────────────────

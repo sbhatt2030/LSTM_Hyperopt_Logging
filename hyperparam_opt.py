@@ -53,7 +53,7 @@ from run_experiment import run_experiment
 # 'compensation_v3' -> 2 GPUs per trial
 PIPELINE = 'compensation_v3'
 
-TRACKING_URI = "http://hurco-lambda.hurco.com:8090"
+TRACKING_URI = "http://localhost:8090"
 
 # ============================================================================
 # PARAM TABLES

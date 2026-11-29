@@ -1,6 +1,6 @@
 """
 Query MLflow for GRU runs on the full dataset and plot hyperparameter scatter plots.
-Run this on hurco-lambda where the MLflow server is accessible.
+Run this where the MLflow server is accessible.
 """
 
 import mlflow
@@ -10,7 +10,7 @@ import matplotlib.colors as mcolors
 import numpy as np
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
-TRACKING_URI   = "http://hurco-lambda.hurco.com:8090"
+TRACKING_URI   = "http://localhost:8090"
 DATA_FILE_PATH = "data/complete_error_prediction_data.npy"
 
 HYPERPARAM_COLS = ["dropout", "learning_rate", "l2_weight", "hidden_size_int", "num_layers_int"]
